@@ -6,6 +6,10 @@
 
 A single funny sentence proving its writer is a human, not a robot: a program that writes the one-liner to `/output/entry.txt` for the make.fun bounty "Funniest \"I'm Not a Robot\" Proof Wins".
 
+## What it does
+
+`main.ts` (Node 22 standard library only) reads `entry.txt` — one line, 141 characters — and copies it byte-for-byte to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). It refuses to run on an empty or multi-line entry instead of writing a broken output file, and it is fully deterministic: running it twice produces byte-identical output.
+
 ## Run it
 
 ```sh
